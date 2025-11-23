@@ -1,0 +1,32 @@
+# Node modules
+node_modules/
+
+# Env files
+.env
+.env.local
+.env.*.local
+
+# Next.js / NestJS build folders
+.next/
+dist/
+out/
+
+
+node_modules/
+.env
+frontend/node_modules/
+backend/node_modules/
+mobile/node_modules/
+.next/
+dist/
+
+# Logs
+*.log
+
+# OS / IDE files
+.DS_Store
+.idea/
+.vscode/
+
+# Optional: temporary files
+*.tmp
